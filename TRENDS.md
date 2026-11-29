@@ -42,6 +42,7 @@ Scan harian otomatis — topik berotasi tiap hari.
 
 
 
+
 - **2026-10-22** · topik `github actions` —
   - [jiayx/d2r-mobile-build](https://github.com/jiayx/d2r-mobile-build) ⭐381 — Reusable GitHub Actions source builds for jhaizhou-ops/d2r-mobile. Bring your own prepared
   - [aarondfrancis/fleet](https://github.com/aarondfrancis/fleet) ⭐144 — macOS app for a fleet of GitHub Actions self-hosted runner machines on a tailnet
@@ -222,3 +223,5 @@ Scan harian otomatis — topik berotasi tiap hari.
   - [Easyblue11/ezness](https://github.com/Easyblue11/ezness) ⭐136 — Windows desktop AI workbench beyond chat. Hand an agent a project folder to read, search, 
   - [shizaishiwo323/scroll-remote](https://github.com/shizaishiwo323/scroll-remote) ⭐98 — Scroll-driven web presentation with a phone remote: the projector shows only the 16:9 stag
   - [kodlaciz/yumurta-stili](https://github.com/kodlaciz/yumurta-stili) ⭐74 — 3B dünyada 2B yumurta kafalı karakterler: Claude ile koddan, ölçülmüş stil. three.js + Can
+- **2026-11-30** · topik `minecraft bot` —
+  - (tidak ada hasil / API gagal — coba lagi besok)
