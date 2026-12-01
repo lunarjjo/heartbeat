@@ -43,6 +43,7 @@ Scan harian otomatis — topik berotasi tiap hari.
 
 
 
+
 - **2026-10-22** · topik `github actions` —
   - [jiayx/d2r-mobile-build](https://github.com/jiayx/d2r-mobile-build) ⭐381 — Reusable GitHub Actions source builds for jhaizhou-ops/d2r-mobile. Bring your own prepared
   - [aarondfrancis/fleet](https://github.com/aarondfrancis/fleet) ⭐144 — macOS app for a fleet of GitHub Actions self-hosted runner machines on a tailnet
@@ -225,3 +226,9 @@ Scan harian otomatis — topik berotasi tiap hari.
   - [kodlaciz/yumurta-stili](https://github.com/kodlaciz/yumurta-stili) ⭐74 — 3B dünyada 2B yumurta kafalı karakterler: Claude ile koddan, ölçülmüş stil. three.js + Can
 - **2026-11-30** · topik `minecraft bot` —
   - (tidak ada hasil / API gagal — coba lagi besok)
+- **2026-12-01** · topik `github actions` —
+  - [erkamyaman/safe-anything](https://github.com/erkamyaman/safe-anything) ⭐934 — Find the holes before someone else does. A security reviewer for your code and your AI age
+  - [KJGX66F/unikraft-xray-node](https://github.com/KJGX66F/unikraft-xray-node) ⭐237 — Unikraft Cloud xray VLESS node: WS primary + XHTTP backup, direct + Cloudflare dual links.
+  - [usejog/joggernaut](https://github.com/usejog/joggernaut) ⭐72 — Agent skills that find why your PRs wait on GitHub Actions CI, fix the cause you pick, and
+  - [brunnojob/ForgeLabs](https://github.com/brunnojob/ForgeLabs) ⭐46 — ForgeLab — plataforma open source para aprender Python e Git, praticar revisão de código e
+  - [MaxoPerf/github-action](https://github.com/MaxoPerf/github-action) ⭐43 — Run MaxoPerf load tests in GitHub Actions and gate your pipeline on the result
