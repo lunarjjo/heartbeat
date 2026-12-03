@@ -46,6 +46,7 @@ Scan harian otomatis — topik berotasi tiap hari.
 
 
 
+
 - **2026-10-22** · topik `github actions` —
   - [jiayx/d2r-mobile-build](https://github.com/jiayx/d2r-mobile-build) ⭐381 — Reusable GitHub Actions source builds for jhaizhou-ops/d2r-mobile. Bring your own prepared
   - [aarondfrancis/fleet](https://github.com/aarondfrancis/fleet) ⭐144 — macOS app for a fleet of GitHub Actions self-hosted runner machines on a tailnet
@@ -246,3 +247,9 @@ Scan harian otomatis — topik berotasi tiap hari.
   - [ThreatDefence/agentic-attack-detections](https://github.com/ThreatDefence/agentic-attack-detections) ⭐1100 — Detection rules and IOCs for AI agent attack frameworks: ARTEX, Cairn, PentAGI, HexStrike,
   - [erkamyaman/safe-anything](https://github.com/erkamyaman/safe-anything) ⭐968 — Find the holes before someone else does. A security reviewer for your code and your AI age
   - [w01fb0ss/PiBot](https://github.com/w01fb0ss/PiBot) ⭐800 — Tell Pi what you need: a local-first AI agent team works on your own computer (macOS, Wind
+- **2026-12-04** · topik `flutter` —
+  - [shortstudioloop/oeksound-nimble-flutter](https://github.com/shortstudioloop/oeksound-nimble-flutter) ⭐329 — Oeksound Nimble Flutter: adaptive texture modulation plugin for Windows 10/11, with transi
+  - [Stackweb38/softube-tape](https://github.com/Stackweb38/softube-tape) ⭐320 — Softube Tape: tape emulation audio plugin for Windows 10/11, with three tape machine model
+  - [shamilton67/native-instruments-flesh](https://github.com/shamilton67/native-instruments-flesh) ⭐320 — Native Instruments Flesh: performance sample-based instrument for Windows 10/11, with six 
+  - [ashshay/TiebaFrosted](https://github.com/ashshay/TiebaFrosted) ⭐239 — 贴吧客户端，prism_ui 液态玻璃设计语言，Flutter 实现。TiebaLite 的 Flutter 重写版。
+  - [ashshay/hobo](https://github.com/ashshay/hobo) ⭐138 — Hobo — 微博客户端，prism_ui 设计语言，Flutter 实现
