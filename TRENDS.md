@@ -48,6 +48,7 @@ Scan harian otomatis — topik berotasi tiap hari.
 
 
 
+
 - **2026-10-22** · topik `github actions` —
   - [jiayx/d2r-mobile-build](https://github.com/jiayx/d2r-mobile-build) ⭐381 — Reusable GitHub Actions source builds for jhaizhou-ops/d2r-mobile. Bring your own prepared
   - [aarondfrancis/fleet](https://github.com/aarondfrancis/fleet) ⭐144 — macOS app for a fleet of GitHub Actions self-hosted runner machines on a tailnet
@@ -256,3 +257,9 @@ Scan harian otomatis — topik berotasi tiap hari.
   - [ashshay/hobo](https://github.com/ashshay/hobo) ⭐138 — Hobo — 微博客户端，prism_ui 设计语言，Flutter 实现
 - **2026-12-05** · topik `creative coding` —
   - (tidak ada hasil / API gagal — coba lagi besok)
+- **2026-12-06** · topik `llm tooling` —
+  - [okimesem1983/blender-ai-mcp-addon](https://github.com/okimesem1983/blender-ai-mcp-addon) ⭐790 — AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. 
+  - [duzhenxun/pop-agent](https://github.com/duzhenxun/pop-agent) ⭐165 — PopAgent local web UI for your coding agents: watch the reasoning stream, cut in with a co
+  - [titisseptian-SS/omniroute-explorer](https://github.com/titisseptian-SS/omniroute-explorer) ⭐164 — OmniRoute Explorer: Lightweight, Open-Access Routing Tool
+  - [capture0x/redwitness](https://github.com/capture0x/redwitness) ⭐146 — AI penetration testing platform: find prompt injection, jailbreaks, data leaks and poisone
+  - [KenjiIra5580/coregold-usdt-vcc-hybrid-ai-model-stack-checkout-guide](https://github.com/KenjiIra5580/coregold-usdt-vcc-hybrid-ai-model-stack-checkout-guide) ⭐115 — As builders increasingly combine domestic and international LLMs—amid headlines like DeepS
