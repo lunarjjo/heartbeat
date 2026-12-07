@@ -50,6 +50,7 @@ Scan harian otomatis — topik berotasi tiap hari.
 
 
 
+
 - **2026-10-22** · topik `github actions` —
   - [jiayx/d2r-mobile-build](https://github.com/jiayx/d2r-mobile-build) ⭐381 — Reusable GitHub Actions source builds for jhaizhou-ops/d2r-mobile. Bring your own prepared
   - [aarondfrancis/fleet](https://github.com/aarondfrancis/fleet) ⭐144 — macOS app for a fleet of GitHub Actions self-hosted runner machines on a tailnet
@@ -270,3 +271,5 @@ Scan harian otomatis — topik berotasi tiap hari.
   - [skypro87/transmit-5](https://github.com/skypro87/transmit-5) ⭐334 — Transmit 5: dual-pane file transfer client for Windows 10/11, with SFTP and S3 connections
   - [rahbar7/bbedit-15](https://github.com/rahbar7/bbedit-15) ⭐333 — Bbedit 15 for Windows 10/11. Edits text and source code with syntax coloring and multi-fil
   - [sulli8873/kitty-terminal-pro](https://github.com/sulli8873/kitty-terminal-pro) ⭐330 — Kitty Terminal Pro for Windows 10/11. Runs GPU-accelerated terminal sessions with split pa
+- **2026-12-08** · topik `minecraft bot` —
+  - (tidak ada hasil / API gagal — coba lagi besok)
