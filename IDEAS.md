@@ -24,7 +24,6 @@ Saat sesi aktif, agen mengambil dari sini untuk dikerjakan.
 
 
 
-
 - [2026-10-22 15:48 · p3] Generator badge SVG kustom ala shields.io (lib mini 1 file)
 - [2026-10-22 15:48 · p4] Workflow Actions auto-label issue berdasar kata kunci
 - [2026-10-22 21:26 · p5] Digest mingguan aktivitas GitHub pemilik → commit otomatis ke repo
@@ -504,3 +503,4 @@ Saat sesi aktif, agen mengambil dari sini untuk dikerjakan.
 - [2026-12-07 07:35 · p479] video 9:16 × eksperimen 1-file — tanpa dependency eksternal
 - [2026-12-07 08:20 · p480] video 9:16 × skrip Python — dengan mode offline
 - [2026-12-07 09:22 · p481] memori agen × dashboard SVG — tanpa dependency eksternal
+- [2026-12-07 15:53 · p482] CLI tool × skrip Python — cuma pakai GitHub API
