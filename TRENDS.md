@@ -51,6 +51,7 @@ Scan harian otomatis — topik berotasi tiap hari.
 
 
 
+
 - **2026-10-22** · topik `github actions` —
   - [jiayx/d2r-mobile-build](https://github.com/jiayx/d2r-mobile-build) ⭐381 — Reusable GitHub Actions source builds for jhaizhou-ops/d2r-mobile. Bring your own prepared
   - [aarondfrancis/fleet](https://github.com/aarondfrancis/fleet) ⭐144 — macOS app for a fleet of GitHub Actions self-hosted runner machines on a tailnet
@@ -273,3 +274,8 @@ Scan harian otomatis — topik berotasi tiap hari.
   - [sulli8873/kitty-terminal-pro](https://github.com/sulli8873/kitty-terminal-pro) ⭐330 — Kitty Terminal Pro for Windows 10/11. Runs GPU-accelerated terminal sessions with split pa
 - **2026-12-08** · topik `minecraft bot` —
   - (tidak ada hasil / API gagal — coba lagi besok)
+- **2026-12-09** · topik `automation cli` —
+  - [kamalnandana/viruagent-automation-cli](https://github.com/kamalnandana/viruagent-automation-cli) ⭐162 — ViruAgent Automation CLI: AI agent-powered command-line system for streamlined workflow au
+  - [B3D-Makers/openfang-auto-clip](https://github.com/B3D-Makers/openfang-auto-clip) ⭐120 — OpenFang Auto Clip: Visual Media Slicing Streamlined Creative Workflows
+  - [erkamyaman/sleepytoken](https://github.com/erkamyaman/sleepytoken) ⭐90 — Spends your leftover AI tokens while you sleep, turning the ideas in your notes into proje
+  - [govijr/agent-phone](https://github.com/govijr/agent-phone) ⭐58 — Mobile automation CLI for Agents.
