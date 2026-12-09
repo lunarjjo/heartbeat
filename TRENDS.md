@@ -52,6 +52,7 @@ Scan harian otomatis — topik berotasi tiap hari.
 
 
 
+
 - **2026-10-22** · topik `github actions` —
   - [jiayx/d2r-mobile-build](https://github.com/jiayx/d2r-mobile-build) ⭐381 — Reusable GitHub Actions source builds for jhaizhou-ops/d2r-mobile. Bring your own prepared
   - [aarondfrancis/fleet](https://github.com/aarondfrancis/fleet) ⭐144 — macOS app for a fleet of GitHub Actions self-hosted runner machines on a tailnet
@@ -279,3 +280,9 @@ Scan harian otomatis — topik berotasi tiap hari.
   - [B3D-Makers/openfang-auto-clip](https://github.com/B3D-Makers/openfang-auto-clip) ⭐120 — OpenFang Auto Clip: Visual Media Slicing Streamlined Creative Workflows
   - [erkamyaman/sleepytoken](https://github.com/erkamyaman/sleepytoken) ⭐90 — Spends your leftover AI tokens while you sleep, turning the ideas in your notes into proje
   - [govijr/agent-phone](https://github.com/govijr/agent-phone) ⭐58 — Mobile automation CLI for Agents.
+- **2026-12-10** · topik `github actions` —
+  - [brunnojob/ForgeLabs](https://github.com/brunnojob/ForgeLabs) ⭐123 — Turn failed GitHub Actions runs into source-linked investigations. Inspect CI evidence, re
+  - [Future-Proof-DS/mlops-for-data-scientists](https://github.com/Future-Proof-DS/mlops-for-data-scientists) ⭐106 — Free MLOps course for data scientists. A hands-on mini course in 5 parts, from notebook to
+  - [bts-io/codehawk](https://github.com/bts-io/codehawk) ⭐94 — Pull request reviews, scans and browser checks for GitHub, run in your own Actions with yo
+  - [dominikmaye5/gh-star-audit](https://github.com/dominikmaye5/gh-star-audit) ⭐80 — Open-source GitHub star credibility, fork-to-star skew, and velocity anomaly auditor (CLI,
+  - [yuwen-cool/actions-speedup](https://github.com/yuwen-cool/actions-speedup) ⭐47 — Agent skill that finds why GitHub Actions CI is slow and shortens the wait, with proof not
