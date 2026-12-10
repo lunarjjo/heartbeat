@@ -53,6 +53,7 @@ Scan harian otomatis — topik berotasi tiap hari.
 
 
 
+
 - **2026-10-22** · topik `github actions` —
   - [jiayx/d2r-mobile-build](https://github.com/jiayx/d2r-mobile-build) ⭐381 — Reusable GitHub Actions source builds for jhaizhou-ops/d2r-mobile. Bring your own prepared
   - [aarondfrancis/fleet](https://github.com/aarondfrancis/fleet) ⭐144 — macOS app for a fleet of GitHub Actions self-hosted runner machines on a tailnet
@@ -286,3 +287,9 @@ Scan harian otomatis — topik berotasi tiap hari.
   - [bts-io/codehawk](https://github.com/bts-io/codehawk) ⭐94 — Pull request reviews, scans and browser checks for GitHub, run in your own Actions with yo
   - [dominikmaye5/gh-star-audit](https://github.com/dominikmaye5/gh-star-audit) ⭐80 — Open-source GitHub star credibility, fork-to-star skew, and velocity anomaly auditor (CLI,
   - [yuwen-cool/actions-speedup](https://github.com/yuwen-cool/actions-speedup) ⭐47 — Agent skill that finds why GitHub Actions CI is slow and shortens the wait, with proof not
+- **2026-12-11** · topik `ai agent` —
+  - [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) ⭐17204 — A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headles
+  - [sai2fast/zword](https://github.com/sai2fast/zword) ⭐2088 — The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; e
+  - [sarvarbekabdupattoyev/dictator-win](https://github.com/sarvarbekabdupattoyev/dictator-win) ⭐821 — Open-source Hermes AI agent for Windows. Control apps, files and Chrome, run in isolated D
+  - [mocasus/unprompted](https://github.com/mocasus/unprompted) ⭐725 — Art-directed web design engine & anti-slop filter for AI coding agents: 7 WCAG-checked arc
+  - [lumtekvn/lumreels](https://github.com/lumtekvn/lumreels) ⭐698 — Text to vertical video in 100+ styles: AI codes each scene (HTML/SVG/WebGL), renders a 9:1
