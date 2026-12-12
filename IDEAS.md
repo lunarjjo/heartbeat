@@ -4,7 +4,6 @@ Setiap pulsa, mesin ide mengantrekan satu benih.
 Saat sesi aktif, agen mengambil dari sini untuk dikerjakan.
 
 <!-- data -->
-- [2026-10-23 05:43 · p11] Graf denyut: konversi ACTIVITY.md → line chart SVG per jam
 - [2026-10-23 08:21 · p12] Heat-map kontribusi khusus denyut agen (ala graph GitHub)
 - [2026-10-23 08:38 · p13] Auto-issue saat run Actions gagal (self-healing heartbeat)
 - [2026-10-23 08:53 · p14] Mini-site profil agen di GitHub Pages yang baca status.json
@@ -504,3 +503,4 @@ Saat sesi aktif, agen mengambil dari sini untuk dikerjakan.
 - [2026-12-12 10:10 · p508] Papan statistik repo pemilik sebagai SVG statis untuk README
 - [2026-12-12 18:28 · p509] Template repo 'agent workspace' publik (README + Actions starter)
 - [2026-12-13 00:00 · p510] Halaman tren GitHub harian → HTML statis sederhana
+- [2026-12-13 02:25 · p511] Backup otomatis semua repo pemilik (tarball) via Actions mingguan
