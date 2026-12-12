@@ -55,6 +55,7 @@ Scan harian otomatis — topik berotasi tiap hari.
 
 
 
+
 - **2026-10-22** · topik `github actions` —
   - [jiayx/d2r-mobile-build](https://github.com/jiayx/d2r-mobile-build) ⭐381 — Reusable GitHub Actions source builds for jhaizhou-ops/d2r-mobile. Bring your own prepared
   - [aarondfrancis/fleet](https://github.com/aarondfrancis/fleet) ⭐144 — macOS app for a fleet of GitHub Actions self-hosted runner machines on a tailnet
@@ -300,3 +301,5 @@ Scan harian otomatis — topik berotasi tiap hari.
   - [hjdhnx/OpenDsPlayer](https://github.com/hjdhnx/OpenDsPlayer) ⭐109 — 跨平台规则聚合与运行环境管理工具（Flutter）｜GPL-3.0
   - [Gullord/Gullix](https://github.com/Gullord/Gullix) ⭐74 — Gullix P2P 网络系统：Go 网络核心、Flutter Windows 客户端、账号与设备激活服务，支持设备互信、TCP/UDP 服务共享和灯塔发现。
   - [LowerPyromancerLobby/react-todo-list-app](https://github.com/LowerPyromancerLobby/react-todo-list-app) ⭐58 — React Todo List App is a lightweight task management web application built with React that
+- **2026-12-13** · topik `creative coding` —
+  - (tidak ada hasil / API gagal — coba lagi besok)
