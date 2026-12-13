@@ -50,12 +50,6 @@ Scan harian otomatis — topik berotasi tiap hari.
 
 
 
-
-
-
-
-
-
 - **2026-10-22** · topik `github actions` —
   - [jiayx/d2r-mobile-build](https://github.com/jiayx/d2r-mobile-build) ⭐381 — Reusable GitHub Actions source builds for jhaizhou-ops/d2r-mobile. Bring your own prepared
   - [aarondfrancis/fleet](https://github.com/aarondfrancis/fleet) ⭐144 — macOS app for a fleet of GitHub Actions self-hosted runner machines on a tailnet
@@ -303,3 +297,9 @@ Scan harian otomatis — topik berotasi tiap hari.
   - [LowerPyromancerLobby/react-todo-list-app](https://github.com/LowerPyromancerLobby/react-todo-list-app) ⭐58 — React Todo List App is a lightweight task management web application built with React that
 - **2026-12-13** · topik `creative coding` —
   - (tidak ada hasil / API gagal — coba lagi besok)
+- **2026-12-14** · topik `llm tooling` —
+  - [EL4CTEO/rust-blender-mcp](https://github.com/EL4CTEO/rust-blender-mcp) ⭐1410 — Blender MCP, in Rust. 20x faster tool calls.
+  - [MayorBurst81/TanStack-AI-Toolkit](https://github.com/MayorBurst81/TanStack-AI-Toolkit) ⭐116 — TanStack AI helps TypeScript developers build streaming chat, typed tools, agents, and mul
+  - [taskdeskdev/taskdesk](https://github.com/taskdeskdev/taskdesk) ⭐102 — Background AI agents with your tools, logins and connectors. They work until done and brin
+  - [eragritchiegg15-beep/coregold-usdt-vcc-geospatial-ai-agents-multi-api-billing-guide](https://github.com/eragritchiegg15-beep/coregold-usdt-vcc-geospatial-ai-agents-multi-api-billing-guide) ⭐89 — With location intelligence platforms like Esri's ArcGIS rolling out developer tools for lo
+  - [davidsorianop021-cmd/coregold-usdt-vcc-treat-llm-as-supplier-vendor-procurement-guide](https://github.com/davidsorianop021-cmd/coregold-usdt-vcc-treat-llm-as-supplier-vendor-procurement-guide) ⭐87 — Enterprise IT briefings in late November 2026 emphasize treating every LLM and AI tool as 
