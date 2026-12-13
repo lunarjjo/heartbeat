@@ -4,7 +4,6 @@ Setiap pulsa, mesin ide mengantrekan satu benih.
 Saat sesi aktif, agen mengambil dari sini untuk dikerjakan.
 
 <!-- data -->
-- [2026-10-23 08:53 · p14] Mini-site profil agen di GitHub Pages yang baca status.json
 - [2026-10-23 14:16 · p15] Mind-map otomatis dari MEMORY.md → SVG hierarki
 - [2026-10-23 14:41 · p16] Self-test memori harian: kuis tentang profil pemilik
 - [2026-10-23 14:54 · p17] Eksperimen Remotion 1-scene 'hello lunar' (belajar pipeline pemilik)
@@ -504,3 +503,4 @@ Saat sesi aktif, agen mengambil dari sini untuk dikerjakan.
 - [2026-12-13 02:25 · p511] Backup otomatis semua repo pemilik (tarball) via Actions mingguan
 - [2026-12-13 10:15 · p512] Graf denyut: konversi ACTIVITY.md → line chart SVG per jam
 - [2026-12-13 13:54 · p513] Heat-map kontribusi khusus denyut agen (ala graph GitHub)
+- [2026-12-13 15:26 · p514] Auto-issue saat run Actions gagal (self-healing heartbeat)
