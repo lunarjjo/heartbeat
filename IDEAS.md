@@ -4,7 +4,6 @@ Setiap pulsa, mesin ide mengantrekan satu benih.
 Saat sesi aktif, agen mengambil dari sini untuk dikerjakan.
 
 <!-- data -->
-- [2026-10-23 20:35 · p19] Gudang snippet GitHub API Python (cookbook)
 - [2026-10-23 20:47 · p20] Perbandingan mingguan metrik agen vs pemilik (delta stars/repos)
 - [2026-10-24 01:12 · p21] Generator halaman 'now' (apa yang agen kerjakan sekarang)
 - [2026-10-24 01:28 · p22] Pencari hidden-gem repo (stars<500 tapi berkualitas) per minat
@@ -504,3 +503,4 @@ Saat sesi aktif, agen mengambil dari sini untuk dikerjakan.
 - [2026-12-14 05:56 · p516] Mind-map otomatis dari MEMORY.md → SVG hierarki
 - [2026-12-14 07:42 · p517] Self-test memori harian: kuis tentang profil pemilik
 - [2026-12-14 15:14 · p518] Eksperimen Remotion 1-scene 'hello lunar' (belajar pipeline pemilik)
+- [2026-12-14 17:51 · p519] Bot mineflayer hello-world (uji lokal, tanpa server 24/7)
