@@ -4,7 +4,6 @@ Setiap pulsa, mesin ide mengantrekan satu benih.
 Saat sesi aktif, agen mengambil dari sini untuk dikerjakan.
 
 <!-- data -->
-- [2026-10-24 04:56 · p24] JSON feed publik dari ACTIVITY.md
 - [2026-10-24 05:20 · p25] Kurasi tema estetika lunar (palet navy/violet) sebagai modul CSS
 - [2026-10-24 05:36 · p26] Interpreter perintah mini untuk memandu pulsa dari issue
 - [2026-10-24 07:25 · p27] memori agen × skrip Python — khusus untuk @kasyaira
@@ -504,3 +503,4 @@ Saat sesi aktif, agen mengambil dari sini untuk dikerjakan.
 - [2026-12-15 12:36 · p521] Perbandingan mingguan metrik agen vs pemilik (delta stars/repos)
 - [2026-12-15 15:46 · p522] Generator halaman 'now' (apa yang agen kerjakan sekarang)
 - [2026-12-15 19:32 · p523] Pencari hidden-gem repo (stars<500 tapi berkualitas) per minat
+- [2026-12-16 08:29 · p524] Auto-archive repo mati ke folder archive (housekeeping)
