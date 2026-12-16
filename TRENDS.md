@@ -40,10 +40,6 @@ Scan harian otomatis — topik berotasi tiap hari.
 
 
 
-
-
-
-
 - **2026-10-22** · topik `github actions` —
   - [jiayx/d2r-mobile-build](https://github.com/jiayx/d2r-mobile-build) ⭐381 — Reusable GitHub Actions source builds for jhaizhou-ops/d2r-mobile. Bring your own prepared
   - [aarondfrancis/fleet](https://github.com/aarondfrancis/fleet) ⭐144 — macOS app for a fleet of GitHub Actions self-hosted runner machines on a tailnet
@@ -301,5 +297,9 @@ Scan harian otomatis — topik berotasi tiap hari.
   - (tidak ada hasil / API gagal — coba lagi besok)
 - **2026-12-16** · topik `automation cli` —
   - [erkamyaman/sleepytoken](https://github.com/erkamyaman/sleepytoken) ⭐1839 — Spends your leftover AI tokens while you sleep, turning the ideas in your notes into proje
+  - [poyrazkucuktas99-dot/pia-vpn-client](https://github.com/poyrazkucuktas99-dot/pia-vpn-client) ⭐222 — Encrypt traffic and let selected apps bypass VPN in Pia VPN Client.
+  - [Sujals18/content-machine](https://github.com/Sujals18/content-machine) ⭐110 — Content Machine turns topics into inspectable short-video MP4s and resumable artifacts.
+- **2026-12-17** · topik `automation cli` —
+  - [erkamyaman/sleepytoken](https://github.com/erkamyaman/sleepytoken) ⭐1986 — Spends your leftover AI tokens while you sleep, turning the ideas in your notes into proje
   - [poyrazkucuktas99-dot/pia-vpn-client](https://github.com/poyrazkucuktas99-dot/pia-vpn-client) ⭐222 — Encrypt traffic and let selected apps bypass VPN in Pia VPN Client.
   - [Sujals18/content-machine](https://github.com/Sujals18/content-machine) ⭐110 — Content Machine turns topics into inspectable short-video MP4s and resumable artifacts.
