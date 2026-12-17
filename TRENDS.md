@@ -34,12 +34,6 @@ Scan harian otomatis — topik berotasi tiap hari.
 
 
 
-
-
-
-
-
-
 - **2026-10-22** · topik `github actions` —
   - [jiayx/d2r-mobile-build](https://github.com/jiayx/d2r-mobile-build) ⭐381 — Reusable GitHub Actions source builds for jhaizhou-ops/d2r-mobile. Bring your own prepared
   - [aarondfrancis/fleet](https://github.com/aarondfrancis/fleet) ⭐144 — macOS app for a fleet of GitHub Actions self-hosted runner machines on a tailnet
@@ -303,3 +297,9 @@ Scan harian otomatis — topik berotasi tiap hari.
   - [erkamyaman/sleepytoken](https://github.com/erkamyaman/sleepytoken) ⭐1986 — Spends your leftover AI tokens while you sleep, turning the ideas in your notes into proje
   - [poyrazkucuktas99-dot/pia-vpn-client](https://github.com/poyrazkucuktas99-dot/pia-vpn-client) ⭐222 — Encrypt traffic and let selected apps bypass VPN in Pia VPN Client.
   - [Sujals18/content-machine](https://github.com/Sujals18/content-machine) ⭐110 — Content Machine turns topics into inspectable short-video MP4s and resumable artifacts.
+- **2026-12-18** · topik `github actions` —
+  - [Future-Proof-DS/mlops-for-data-scientists](https://github.com/Future-Proof-DS/mlops-for-data-scientists) ⭐152 — Free MLOps course for data scientists. A hands-on mini course in 5 parts, from notebook to
+  - [GTA-VI-Release-Download/.github](https://github.com/GTA-VI-Release-Download/.github) ⭐140 — GTA VI is a large-scale open-world action game from Rockstar Games, taking players to the 
+  - [Fabrizio9898/job-radar](https://github.com/Fabrizio9898/job-radar) ⭐68 — Búsqueda laboral en piloto automático: revisa ~6.000 ofertas por día con una tarea program
+  - [lockyer-labs/github-actions-hacks](https://github.com/lockyer-labs/github-actions-hacks) ⭐59 — Measured tweaks that make GitHub-hosted runners faster: nodiscard, parallel git checkout, 
+  - [agentrail-co/agentrail](https://github.com/agentrail-co/agentrail) ⭐49 — Open-core Agent Experience platform — 139-check Agent Readiness CLI, GitHub Action, agent 
