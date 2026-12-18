@@ -28,12 +28,6 @@ Scan harian otomatis — topik berotasi tiap hari.
 
 
 
-
-
-
-
-
-
 - **2026-10-22** · topik `github actions` —
   - [jiayx/d2r-mobile-build](https://github.com/jiayx/d2r-mobile-build) ⭐381 — Reusable GitHub Actions source builds for jhaizhou-ops/d2r-mobile. Bring your own prepared
   - [aarondfrancis/fleet](https://github.com/aarondfrancis/fleet) ⭐144 — macOS app for a fleet of GitHub Actions self-hosted runner machines on a tailnet
@@ -303,3 +297,9 @@ Scan harian otomatis — topik berotasi tiap hari.
   - [Fabrizio9898/job-radar](https://github.com/Fabrizio9898/job-radar) ⭐68 — Búsqueda laboral en piloto automático: revisa ~6.000 ofertas por día con una tarea program
   - [lockyer-labs/github-actions-hacks](https://github.com/lockyer-labs/github-actions-hacks) ⭐59 — Measured tweaks that make GitHub-hosted runners faster: nodiscard, parallel git checkout, 
   - [agentrail-co/agentrail](https://github.com/agentrail-co/agentrail) ⭐49 — Open-core Agent Experience platform — 139-check Agent Readiness CLI, GitHub Action, agent 
+- **2026-12-19** · topik `ai agent` —
+  - [sai2fast/zword](https://github.com/sai2fast/zword) ⭐3275 — The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; e
+  - [future-agi/omega](https://github.com/future-agi/omega) ⭐2023 — Next-generation open-source framework for long-running, self-improving autonomous AI agent
+  - [mikutyan4/P-Accept](https://github.com/mikutyan4/P-Accept) ⭐1362 — Calibrated paper acceptance probability & positioning for top AI conferences (ICLR, NeurIP
+  - [51bodila/awesome-chatgpt-trading](https://github.com/51bodila/awesome-chatgpt-trading) ⭐1178 — Two paths in one repo: learn quant trading from zero, or trade now with a team of AI tradi
+  - [xsser/agx](https://github.com/xsser/agx) ⭐755 — 2x your Antigravity & Gemini quota — Bridge Gemini Web Agent (4 Carbon Deep Think) into An
