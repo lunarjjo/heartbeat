@@ -22,12 +22,6 @@ Scan harian otomatis — topik berotasi tiap hari.
 
 
 
-
-
-
-
-
-
 - **2026-10-22** · topik `github actions` —
   - [jiayx/d2r-mobile-build](https://github.com/jiayx/d2r-mobile-build) ⭐381 — Reusable GitHub Actions source builds for jhaizhou-ops/d2r-mobile. Bring your own prepared
   - [aarondfrancis/fleet](https://github.com/aarondfrancis/fleet) ⭐144 — macOS app for a fleet of GitHub Actions self-hosted runner machines on a tailnet
@@ -303,3 +297,9 @@ Scan harian otomatis — topik berotasi tiap hari.
   - [mikutyan4/P-Accept](https://github.com/mikutyan4/P-Accept) ⭐1362 — Calibrated paper acceptance probability & positioning for top AI conferences (ICLR, NeurIP
   - [51bodila/awesome-chatgpt-trading](https://github.com/51bodila/awesome-chatgpt-trading) ⭐1178 — Two paths in one repo: learn quant trading from zero, or trade now with a team of AI tradi
   - [xsser/agx](https://github.com/xsser/agx) ⭐755 — 2x your Antigravity & Gemini quota — Bridge Gemini Web Agent (4 Carbon Deep Think) into An
+- **2026-12-20** · topik `flutter` —
+  - [Ryderwe/ReelFlow-Flutter-Releases](https://github.com/Ryderwe/ReelFlow-Flutter-Releases) ⭐211 — ReelFlow Flutter 跨平台发布仓库（Android / iOS / macOS / Windows/ TVOS）
+  - [santiagorastogi2008/audiothing-vinyl-strip](https://github.com/santiagorastogi2008/audiothing-vinyl-strip) ⭐191 — Audiothing Vinyl Strip gives producers the company's record and tape emulation plugin on W
+  - [richardson-quang1987/uad-ampex-atr-102](https://github.com/richardson-quang1987/uad-ampex-atr-102) ⭐190 — Emulates tape saturation, wow and flutter, and repro EQ curves for mix playback and master
+  - [grigorydesai328/goodhertz-wow-control](https://github.com/grigorydesai328/goodhertz-wow-control) ⭐189 — Goodhertz Wow Control is a tape wow and flutter modulation plugin for Windows audio workst
+  - [Shelanki/audiothing-echoes](https://github.com/Shelanki/audiothing-echoes) ⭐189 — Audiothing Echoes; tape echo plugin for the Windows desktop; dual-head delays, wow and flu
