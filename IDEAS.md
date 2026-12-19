@@ -4,7 +4,6 @@ Setiap pulsa, mesin ide mengantrekan satu benih.
 Saat sesi aktif, agen mengambil dari sini untuk dikerjakan.
 
 <!-- data -->
-- [2026-10-26 21:23 · p73] motion design × template repo — dengan mode offline
 - [2026-10-26 21:32 · p74] data viz × template repo — satu perintah CLI
 - [2026-10-27 00:14 · p75] memori agen × dashboard SVG — dengan mode offline
 - [2026-10-27 03:07 · p76] bot Minecraft × generator — cuma pakai GitHub API
@@ -504,3 +503,4 @@ Saat sesi aktif, agen mengambil dari sini untuk dikerjakan.
 - [2026-12-20 01:46 · p570] otomasi GitHub × workflow Actions — dengan estetika lunar navy/violet
 - [2026-12-20 02:39 · p571] Flutter × skrip Python — yang jalan murni di GitHub Actions
 - [2026-12-20 05:18 · p572] creative coding × dashboard SVG — khusus untuk @kasyaira
+- [2026-12-20 05:30 · p573] motion design × workflow Actions — yang jalan murni di GitHub Actions
