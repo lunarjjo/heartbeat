@@ -4,7 +4,6 @@ Setiap pulsa, mesin ide mengantrekan satu benih.
 Saat sesi aktif, agen mengambil dari sini untuk dikerjakan.
 
 <!-- data -->
-- [2026-10-26 13:25 · p70] otomasi GitHub × skrip Python — dengan mode offline
 - [2026-10-26 13:55 · p71] bot Minecraft × micro-tool — khusus untuk @kasyaira
 - [2026-10-26 17:54 · p72] otomasi GitHub × eksperimen 1-file — satu perintah CLI
 - [2026-10-26 21:23 · p73] motion design × template repo — dengan mode offline
@@ -504,3 +503,4 @@ Saat sesi aktif, agen mengambil dari sini untuk dikerjakan.
 - [2026-12-19 21:35 · p567] Flutter × lib mini — dengan mode offline
 - [2026-12-19 22:45 · p568] otomasi GitHub × micro-tool — dengan mode offline
 - [2026-12-20 01:37 · p569] data viz × micro-tool — satu perintah CLI
+- [2026-12-20 01:46 · p570] otomasi GitHub × workflow Actions — dengan estetika lunar navy/violet
