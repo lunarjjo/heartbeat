@@ -19,9 +19,6 @@ Scan harian otomatis — topik berotasi tiap hari.
 
 
 
-
-
-
 - **2026-10-22** · topik `github actions` —
   - [jiayx/d2r-mobile-build](https://github.com/jiayx/d2r-mobile-build) ⭐381 — Reusable GitHub Actions source builds for jhaizhou-ops/d2r-mobile. Bring your own prepared
   - [aarondfrancis/fleet](https://github.com/aarondfrancis/fleet) ⭐144 — macOS app for a fleet of GitHub Actions self-hosted runner machines on a tailnet
@@ -303,3 +300,6 @@ Scan harian otomatis — topik berotasi tiap hari.
   - [richardson-quang1987/uad-ampex-atr-102](https://github.com/richardson-quang1987/uad-ampex-atr-102) ⭐190 — Emulates tape saturation, wow and flutter, and repro EQ curves for mix playback and master
   - [grigorydesai328/goodhertz-wow-control](https://github.com/grigorydesai328/goodhertz-wow-control) ⭐189 — Goodhertz Wow Control is a tape wow and flutter modulation plugin for Windows audio workst
   - [Shelanki/audiothing-echoes](https://github.com/Shelanki/audiothing-echoes) ⭐189 — Audiothing Echoes; tape echo plugin for the Windows desktop; dual-head delays, wow and flu
+- **2026-12-21** · topik `creative coding` —
+  - [Biswajit-sahoo-code/Py-animation](https://github.com/Biswajit-sahoo-code/Py-animation) ⭐48 — 🐍 Python Animation CollectionA collection of creative Python projects, 3D animations, and 
+  - [ohmiler/awesome-frontend-prompts](https://github.com/ohmiler/awesome-frontend-prompts) ⭐44 — A curated collection of high-quality frontend prompts for AI coding agents. Build stunning
