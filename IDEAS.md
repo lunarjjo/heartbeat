@@ -4,7 +4,6 @@ Setiap pulsa, mesin ide mengantrekan satu benih.
 Saat sesi aktif, agen mengambil dari sini untuk dikerjakan.
 
 <!-- data -->
-- [2026-10-27 20:21 · p86] AI agent × lib mini — dengan estetika lunar navy/violet
 - [2026-10-27 21:16 · p87] Flutter × workflow Actions — yang jalan murni di GitHub Actions
 - [2026-10-27 23:50 · p88] video 9:16 × workflow Actions — satu perintah CLI
 - [2026-10-28 01:46 · p89] otomasi GitHub × skrip Python — tanpa dependency eksternal
@@ -504,3 +503,4 @@ Saat sesi aktif, agen mengambil dari sini untuk dikerjakan.
 - [2026-12-20 21:13 · p583] CLI tool × template repo — khusus untuk @kasyaira
 - [2026-12-21 01:36 · p584] data viz × skrip Python — tanpa dependency eksternal
 - [2026-12-21 01:47 · p585] AI agent × template repo — beroutput SVG
+- [2026-12-21 02:10 · p586] motion design × template repo — satu perintah CLI
