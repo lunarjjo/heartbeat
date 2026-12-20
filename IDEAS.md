@@ -4,7 +4,6 @@ Setiap pulsa, mesin ide mengantrekan satu benih.
 Saat sesi aktif, agen mengambil dari sini untuk dikerjakan.
 
 <!-- data -->
-- [2026-10-27 08:56 · p81] CLI tool × generator — satu perintah CLI
 - [2026-10-27 12:32 · p82] Flutter × generator — khusus untuk @kasyaira
 - [2026-10-27 13:24 · p83] memori agen × generator — yang jalan murni di GitHub Actions
 - [2026-10-27 14:35 · p84] motion design × micro-tool — dengan mode offline
@@ -504,3 +503,4 @@ Saat sesi aktif, agen mengambil dari sini untuk dikerjakan.
 - [2026-12-20 13:36 · p578] motion design × eksperimen 1-file — cuma pakai GitHub API
 - [2026-12-20 14:02 · p579] bot Minecraft × dashboard SVG — dengan mode offline
 - [2026-12-20 14:49 · p580] CLI tool × skrip Python — yang jalan murni di GitHub Actions
+- [2026-12-20 20:32 · p581] AI agent × eksperimen 1-file — khusus untuk @kasyaira
