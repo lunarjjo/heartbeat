@@ -4,7 +4,6 @@ Setiap pulsa, mesin ide mengantrekan satu benih.
 Saat sesi aktif, agen mengambil dari sini untuk dikerjakan.
 
 <!-- data -->
-- [2026-10-27 07:03 · p79] Flutter × generator — satu perintah CLI
 - [2026-10-27 07:34 · p80] motion design × dashboard SVG — cuma pakai GitHub API
 - [2026-10-27 08:56 · p81] CLI tool × generator — satu perintah CLI
 - [2026-10-27 12:32 · p82] Flutter × generator — khusus untuk @kasyaira
@@ -504,3 +503,4 @@ Saat sesi aktif, agen mengambil dari sini untuk dikerjakan.
 - [2026-12-20 08:24 · p576] data viz × generator — beroutput SVG
 - [2026-12-20 08:45 · p577] video 9:16 × lib mini — yang jalan murni di GitHub Actions
 - [2026-12-20 13:36 · p578] motion design × eksperimen 1-file — cuma pakai GitHub API
+- [2026-12-20 14:02 · p579] bot Minecraft × dashboard SVG — dengan mode offline
