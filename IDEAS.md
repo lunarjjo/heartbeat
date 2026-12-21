@@ -4,7 +4,6 @@ Setiap pulsa, mesin ide mengantrekan satu benih.
 Saat sesi aktif, agen mengambil dari sini untuk dikerjakan.
 
 <!-- data -->
-- [2026-10-28 09:23 · p95] CLI tool × eksperimen 1-file — dengan mode offline
 - [2026-10-28 12:05 · p96] bot Minecraft × lib mini — cuma pakai GitHub API
 - [2026-10-28 14:20 · p97] creative coding × dashboard SVG — satu perintah CLI
 - [2026-10-28 16:50 · p98] bot Minecraft × micro-tool — satu perintah CLI
@@ -504,3 +503,4 @@ Saat sesi aktif, agen mengambil dari sini untuk dikerjakan.
 - [2026-12-21 11:56 · p592] otomasi GitHub × generator — tanpa dependency eksternal
 - [2026-12-21 16:12 · p593] bot Minecraft × lib mini — satu perintah CLI
 - [2026-12-21 16:35 · p594] Flutter × generator — beroutput SVG
+- [2026-12-21 19:47 · p595] bot Minecraft × lib mini — cuma pakai GitHub API
