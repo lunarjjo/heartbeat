@@ -13,12 +13,6 @@ Scan harian otomatis — topik berotasi tiap hari.
 
 
 
-
-
-
-
-
-
 - **2026-10-22** · topik `github actions` —
   - [jiayx/d2r-mobile-build](https://github.com/jiayx/d2r-mobile-build) ⭐381 — Reusable GitHub Actions source builds for jhaizhou-ops/d2r-mobile. Bring your own prepared
   - [aarondfrancis/fleet](https://github.com/aarondfrancis/fleet) ⭐144 — macOS app for a fleet of GitHub Actions self-hosted runner machines on a tailnet
@@ -303,3 +297,9 @@ Scan harian otomatis — topik berotasi tiap hari.
 - **2026-12-21** · topik `creative coding` —
   - [Biswajit-sahoo-code/Py-animation](https://github.com/Biswajit-sahoo-code/Py-animation) ⭐48 — 🐍 Python Animation CollectionA collection of creative Python projects, 3D animations, and 
   - [ohmiler/awesome-frontend-prompts](https://github.com/ohmiler/awesome-frontend-prompts) ⭐44 — A curated collection of high-quality frontend prompts for AI coding agents. Build stunning
+- **2026-12-22** · topik `llm tooling` —
+  - [h9-tec/llm-application-system-design](https://github.com/h9-tec/llm-application-system-design) ⭐89 — An engineering field guide to building reliable LLM applications: inference, context, retr
+  - [NHTanvir/awesome-ai-dev-tools](https://github.com/NHTanvir/awesome-ai-dev-tools) ⭐88 — awesome-ai-dev-tools is a curated, CI-checked list of AI developer tools with direct links
+  - [Audrey-cn/splash-m1-turbo](https://github.com/Audrey-cn/splash-m1-turbo) ⭐82 — Splash tuned for local LLM inference on Apple M1 Macs. Metal optimizations, optional Apple
+  - [mehmoodmughal0019-gif/pinokio-local-ai](https://github.com/mehmoodmughal0019-gif/pinokio-local-ai) ⭐80 — A Pinokio-centered catalog of local AI tools and projects.
+  - [Naton1/printer](https://github.com/Naton1/printer) ⭐79 — Self-hosted runtime for long-lived, autonomous LLM trading agents, each with its own memor
