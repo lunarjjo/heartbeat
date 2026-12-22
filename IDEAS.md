@@ -4,7 +4,6 @@ Setiap pulsa, mesin ide mengantrekan satu benih.
 Saat sesi aktif, agen mengambil dari sini untuk dikerjakan.
 
 <!-- data -->
-- [2026-10-28 21:27 · p100] Flutter × generator — dengan mode offline
 - [2026-10-28 23:42 · p101] data viz × workflow Actions — satu perintah CLI
 - [2026-10-29 01:13 · p102] Flutter × lib mini — tanpa dependency eksternal
 - [2026-10-29 02:50 · p103] memori agen × workflow Actions — yang jalan murni di GitHub Actions
@@ -504,3 +503,4 @@ Saat sesi aktif, agen mengambil dari sini untuk dikerjakan.
 - [2026-12-22 02:24 · p597] otomasi GitHub × eksperimen 1-file — khusus untuk @kasyaira
 - [2026-12-22 04:35 · p598] otomasi GitHub × generator — yang jalan murni di GitHub Actions
 - [2026-12-22 08:37 · p599] AI agent × lib mini — yang jalan murni di GitHub Actions
+- [2026-12-22 08:50 · p600] motion design × lib mini — dengan mode offline
