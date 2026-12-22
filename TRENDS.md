@@ -7,12 +7,6 @@ Scan harian otomatis — topik berotasi tiap hari.
 
 
 
-
-
-
-
-
-
 - **2026-10-22** · topik `github actions` —
   - [jiayx/d2r-mobile-build](https://github.com/jiayx/d2r-mobile-build) ⭐381 — Reusable GitHub Actions source builds for jhaizhou-ops/d2r-mobile. Bring your own prepared
   - [aarondfrancis/fleet](https://github.com/aarondfrancis/fleet) ⭐144 — macOS app for a fleet of GitHub Actions self-hosted runner machines on a tailnet
@@ -303,3 +297,9 @@ Scan harian otomatis — topik berotasi tiap hari.
   - [Audrey-cn/splash-m1-turbo](https://github.com/Audrey-cn/splash-m1-turbo) ⭐82 — Splash tuned for local LLM inference on Apple M1 Macs. Metal optimizations, optional Apple
   - [mehmoodmughal0019-gif/pinokio-local-ai](https://github.com/mehmoodmughal0019-gif/pinokio-local-ai) ⭐80 — A Pinokio-centered catalog of local AI tools and projects.
   - [Naton1/printer](https://github.com/Naton1/printer) ⭐79 — Self-hosted runtime for long-lived, autonomous LLM trading agents, each with its own memor
+- **2026-12-23** · topik `remotion` —
+  - [HyunSeob/droidpod](https://github.com/HyunSeob/droidpod) ⭐867 — Give your AI agent a real phone. Turn a spare Android into a remote MCP server — one APK, 
+  - [gmidave/ai-motion-studio](https://github.com/gmidave/ai-motion-studio) ⭐430 — All-in-one AI motion graphics & 3D studio toolkit — 38 open-source video, 3D, CAD, voice &
+  - [iliaoke/AntiGravity-Unlocked](https://github.com/iliaoke/AntiGravity-Unlocked) ⭐423 — 跨平台 Google Antigravity 全客户端地区限制解锁工具，支持 Windows 11、macOS 与 Linux / WSL2（覆盖桌面端独立副本、agy CLI、V
+  - [High-old-link/clip-studio-tabmate](https://github.com/High-old-link/clip-studio-tabmate) ⭐398 — For digital illustrators using pen displays, Clip Studio Tabmate is the Windows shortcut r
+  - [joranemla/tailremote](https://github.com/joranemla/tailremote) ⭐394 — tailremote: 0.5MB ultra-low-latency remote desktop with Tailscale mesh, HEVC encoding and 
