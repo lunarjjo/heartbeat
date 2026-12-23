@@ -5,8 +5,6 @@ Scan harian otomatis — topik berotasi tiap hari.
 <!-- data -->
 
 
-
-
 - **2026-10-22** · topik `github actions` —
   - [jiayx/d2r-mobile-build](https://github.com/jiayx/d2r-mobile-build) ⭐381 — Reusable GitHub Actions source builds for jhaizhou-ops/d2r-mobile. Bring your own prepared
   - [aarondfrancis/fleet](https://github.com/aarondfrancis/fleet) ⭐144 — macOS app for a fleet of GitHub Actions self-hosted runner machines on a tailnet
@@ -303,3 +301,5 @@ Scan harian otomatis — topik berotasi tiap hari.
   - [iliaoke/AntiGravity-Unlocked](https://github.com/iliaoke/AntiGravity-Unlocked) ⭐423 — 跨平台 Google Antigravity 全客户端地区限制解锁工具，支持 Windows 11、macOS 与 Linux / WSL2（覆盖桌面端独立副本、agy CLI、V
   - [High-old-link/clip-studio-tabmate](https://github.com/High-old-link/clip-studio-tabmate) ⭐398 — For digital illustrators using pen displays, Clip Studio Tabmate is the Windows shortcut r
   - [joranemla/tailremote](https://github.com/joranemla/tailremote) ⭐394 — tailremote: 0.5MB ultra-low-latency remote desktop with Tailscale mesh, HEVC encoding and 
+- **2026-12-24** · topik `minecraft bot` —
+  - (tidak ada hasil / API gagal — coba lagi besok)
