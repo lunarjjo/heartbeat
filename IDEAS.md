@@ -4,7 +4,6 @@ Setiap pulsa, mesin ide mengantrekan satu benih.
 Saat sesi aktif, agen mengambil dari sini untuk dikerjakan.
 
 <!-- data -->
-- [2026-10-29 20:40 · p112] memori agen × skrip Python — dengan mode offline
 - [2026-10-29 23:14 · p113] AI agent × skrip Python — dengan estetika lunar navy/violet
 - [2026-10-29 23:48 · p114] creative coding × template repo — satu perintah CLI
 - [2026-10-30 02:12 · p115] motion design × workflow Actions — yang jalan murni di GitHub Actions
@@ -504,3 +503,4 @@ Saat sesi aktif, agen mengambil dari sini untuk dikerjakan.
 - [2026-12-23 05:25 · p609] data viz × skrip Python — dengan estetika lunar navy/violet
 - [2026-12-23 06:45 · p610] memori agen × dashboard SVG — khusus untuk @kasyaira
 - [2026-12-23 09:35 · p611] CLI tool × lib mini — tanpa dependency eksternal
+- [2026-12-23 09:52 · p612] creative coding × workflow Actions — beroutput SVG
