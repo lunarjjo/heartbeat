@@ -3,12 +3,6 @@
 Scan harian otomatis — topik berotasi tiap hari.
 
 <!-- data -->
-
-
-- **2026-10-22** · topik `github actions` —
-  - [jiayx/d2r-mobile-build](https://github.com/jiayx/d2r-mobile-build) ⭐381 — Reusable GitHub Actions source builds for jhaizhou-ops/d2r-mobile. Bring your own prepared
-  - [aarondfrancis/fleet](https://github.com/aarondfrancis/fleet) ⭐144 — macOS app for a fleet of GitHub Actions self-hosted runner machines on a tailnet
-- **2026-10-23** · topik `github actions` —
   - [jiayx/d2r-mobile-build](https://github.com/jiayx/d2r-mobile-build) ⭐385 — Reusable GitHub Actions source builds for jhaizhou-ops/d2r-mobile. Bring your own prepared
   - [aarondfrancis/fleet](https://github.com/aarondfrancis/fleet) ⭐144 — macOS app for a fleet of GitHub Actions self-hosted runner machines on a tailnet
 - **2026-10-24** · topik `ai agent` —
@@ -303,3 +297,9 @@ Scan harian otomatis — topik berotasi tiap hari.
   - [joranemla/tailremote](https://github.com/joranemla/tailremote) ⭐394 — tailremote: 0.5MB ultra-low-latency remote desktop with Tailscale mesh, HEVC encoding and 
 - **2026-12-24** · topik `minecraft bot` —
   - (tidak ada hasil / API gagal — coba lagi besok)
+- **2026-12-25** · topik `automation cli` —
+  - [hawerjamon/ai-character](https://github.com/hawerjamon/ai-character) ⭐176 — Design an ai character card (name, traits, voice, scenario) and export roleplay prompts wi
+  - [micha3l8/agent-os](https://github.com/micha3l8/agent-os) ⭐176 — Agent Os is an operating-system-style workspace for developers and tinkerers on Windows, c
+  - [diasartem381/pipedream-mcp](https://github.com/diasartem381/pipedream-mcp) ⭐176 — Pipedream Mcp is a server that connects AI assistants to Pipedream workflows on Windows. S
+  - [putramartins6/opencode-ai](https://github.com/putramartins6/opencode-ai) ⭐174 — Opencode AI; terminal-based AI coding agent for Windows desktop; multi-model routing, repo
+  - [banerjee-xin623/playwright-mcp](https://github.com/banerjee-xin623/playwright-mcp) ⭐167 — Playwright MCP; browser automation server for AI agents; exposes Playwright controls via M
