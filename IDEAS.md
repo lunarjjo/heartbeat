@@ -4,7 +4,6 @@ Setiap pulsa, mesin ide mengantrekan satu benih.
 Saat sesi aktif, agen mengambil dari sini untuk dikerjakan.
 
 <!-- data -->
-- [2026-10-31 02:29 · p128] creative coding × dashboard SVG — satu perintah CLI
 - [2026-10-31 03:36 · p129] data viz × skrip Python — dengan estetika lunar navy/violet
 - [2026-10-31 04:41 · p130] CLI tool × dashboard SVG — khusus untuk @kasyaira
 - [2026-10-31 06:53 · p131] bot Minecraft × lib mini — yang jalan murni di GitHub Actions
@@ -504,3 +503,4 @@ Saat sesi aktif, agen mengambil dari sini untuk dikerjakan.
 - [2026-12-24 12:53 · p625] video 9:16 × skrip Python — yang jalan murni di GitHub Actions
 - [2026-12-24 17:55 · p626] bot Minecraft × template repo — beroutput SVG
 - [2026-12-24 18:41 · p627] motion design × template repo — tanpa dependency eksternal
+- [2026-12-24 20:35 · p628] video 9:16 × template repo — yang jalan murni di GitHub Actions
