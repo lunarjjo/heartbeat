@@ -3,9 +3,6 @@
 Scan harian otomatis — topik berotasi tiap hari.
 
 <!-- data -->
-  - [jiayx/d2r-mobile-build](https://github.com/jiayx/d2r-mobile-build) ⭐385 — Reusable GitHub Actions source builds for jhaizhou-ops/d2r-mobile. Bring your own prepared
-  - [aarondfrancis/fleet](https://github.com/aarondfrancis/fleet) ⭐144 — macOS app for a fleet of GitHub Actions self-hosted runner machines on a tailnet
-- **2026-10-24** · topik `ai agent` —
   - [onehumanbeing/esp32-iphone-agent](https://github.com/onehumanbeing/esp32-iphone-agent) ⭐3622 — Let an AI model use a real iPhone with a $7 ESP32: AirPlay eyes, USB HID hands, any OpenAI
   - [Leonxlnx/earshot](https://github.com/Leonxlnx/earshot) ⭐2408 — Ears for coding agents: let AI hear, review and make sound. CPU-only, open source.
   - [rociiu/talorys](https://github.com/rociiu/talorys) ⭐1375 — Your personal AI agent in your own Cloudflare account. Chat, memory, tasks, notes and sche
@@ -303,3 +300,6 @@ Scan harian otomatis — topik berotasi tiap hari.
   - [diasartem381/pipedream-mcp](https://github.com/diasartem381/pipedream-mcp) ⭐176 — Pipedream Mcp is a server that connects AI assistants to Pipedream workflows on Windows. S
   - [putramartins6/opencode-ai](https://github.com/putramartins6/opencode-ai) ⭐174 — Opencode AI; terminal-based AI coding agent for Windows desktop; multi-model routing, repo
   - [banerjee-xin623/playwright-mcp](https://github.com/banerjee-xin623/playwright-mcp) ⭐167 — Playwright MCP; browser automation server for AI agents; exposes Playwright controls via M
+- **2026-12-26** · topik `github actions` —
+  - [Exterioralrepresent/ci-job-lens](https://github.com/Exterioralrepresent/ci-job-lens) ⭐75 — A GitHub Actions workflow analyzer focused on slow and flaky CI jobs.
+  - [sfumato-ai/git-outta-here-claude](https://github.com/sfumato-ai/git-outta-here-claude) ⭐48 — A GitHub Action that blocks explicit Claude and Anthropic attribution in pull requests, co
