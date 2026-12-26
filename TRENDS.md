@@ -3,12 +3,6 @@
 Scan harian otomatis — topik berotasi tiap hari.
 
 <!-- data -->
-  - [onehumanbeing/esp32-iphone-agent](https://github.com/onehumanbeing/esp32-iphone-agent) ⭐3622 — Let an AI model use a real iPhone with a $7 ESP32: AirPlay eyes, USB HID hands, any OpenAI
-  - [Leonxlnx/earshot](https://github.com/Leonxlnx/earshot) ⭐2408 — Ears for coding agents: let AI hear, review and make sound. CPU-only, open source.
-  - [rociiu/talorys](https://github.com/rociiu/talorys) ⭐1375 — Your personal AI agent in your own Cloudflare account. Chat, memory, tasks, notes and sche
-  - [jwuthri-cloud/Tracely-ai](https://github.com/jwuthri-cloud/Tracely-ai) ⭐1156 — Trace-native CI/CD for AI agents: grade production traces, cluster failures, freeze them i
-  - [cranebeaker/coop-anything](https://github.com/cranebeaker/coop-anything) ⭐1000 — Co-op Anything: point your AI agent at any single-player game and play it with friends (on
-- **2026-10-25** · topik `flutter` —
   - [ikooc/baidujiexi_app](https://github.com/ikooc/baidujiexi_app) ⭐227 — 百度网盘直链解析助手 Flutter 客户端（Android / Windows）：远端配置 + 直链解析 + 内置 Gopeed 多线程下载
   - [mornyeapp/Mornye-Desktop](https://github.com/mornyeapp/Mornye-Desktop) ⭐142 — Desktop music player for your personal library on macOS, Windows and Linux. Built with Flu
   - [lwh0630/SignalScope](https://github.com/lwh0630/SignalScope) ⭐132 — SignalScope — An Android network-signal inspector built with Flutter and Kotlin. SIM, LTE/
@@ -303,3 +297,9 @@ Scan harian otomatis — topik berotasi tiap hari.
 - **2026-12-26** · topik `github actions` —
   - [Exterioralrepresent/ci-job-lens](https://github.com/Exterioralrepresent/ci-job-lens) ⭐75 — A GitHub Actions workflow analyzer focused on slow and flaky CI jobs.
   - [sfumato-ai/git-outta-here-claude](https://github.com/sfumato-ai/git-outta-here-claude) ⭐48 — A GitHub Action that blocks explicit Claude and Anthropic attribution in pull requests, co
+- **2026-12-27** · topik `ai agent` —
+  - [yetone/alma](https://github.com/yetone/alma) ⭐6076 — AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android
+  - [Bndrwe/bob](https://github.com/Bndrwe/bob) ⭐4253 — A 3D modeling, lighting and rendering engine for AI agents. One small file, no dependencie
+  - [PycKamil/skyfall](https://github.com/PycKamil/skyfall) ⭐3050 — A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands 
+  - [rustyardorg/rustyard](https://github.com/rustyardorg/rustyard) ⭐1732 — Free, open-source app store and package manager for Rust apps. Includes an MCP server for 
+  - [xuliang2024/lowb](https://github.com/xuliang2024/lowb) ⭐1262 — AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、C
