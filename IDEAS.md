@@ -4,7 +4,6 @@ Setiap pulsa, mesin ide mengantrekan satu benih.
 Saat sesi aktif, agen mengambil dari sini untuk dikerjakan.
 
 <!-- data -->
-- [2026-11-03 01:48 · p166] Flutter × dashboard SVG — cuma pakai GitHub API
 - [2026-11-03 06:55 · p167] creative coding × template repo — satu perintah CLI
 - [2026-11-03 07:54 · p168] otomasi GitHub × lib mini — cuma pakai GitHub API
 - [2026-11-03 08:45 · p169] motion design × eksperimen 1-file — yang jalan murni di GitHub Actions
@@ -504,3 +503,4 @@ Saat sesi aktif, agen mengambil dari sini untuk dikerjakan.
 - [2026-12-27 15:32 · p663] data viz × template repo — dengan mode offline
 - [2026-12-27 20:38 · p664] CLI tool × generator — tanpa dependency eksternal
 - [2026-12-27 20:55 · p665] CLI tool × workflow Actions — dengan mode offline
+- [2026-12-27 22:58 · p666] memori agen × dashboard SVG — cuma pakai GitHub API
