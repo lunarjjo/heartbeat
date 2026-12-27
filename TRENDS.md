@@ -3,12 +3,6 @@
 Scan harian otomatis — topik berotasi tiap hari.
 
 <!-- data -->
-  - [ikooc/baidujiexi_app](https://github.com/ikooc/baidujiexi_app) ⭐227 — 百度网盘直链解析助手 Flutter 客户端（Android / Windows）：远端配置 + 直链解析 + 内置 Gopeed 多线程下载
-  - [mornyeapp/Mornye-Desktop](https://github.com/mornyeapp/Mornye-Desktop) ⭐142 — Desktop music player for your personal library on macOS, Windows and Linux. Built with Flu
-  - [lwh0630/SignalScope](https://github.com/lwh0630/SignalScope) ⭐132 — SignalScope — An Android network-signal inspector built with Flutter and Kotlin. SIM, LTE/
-  - [Dr-xu193/syncnote-community](https://github.com/Dr-xu193/syncnote-community) ⭐108 — MIT-licensed Flutter workspace for notes, tasks, journals, cloud files and research. Bring
-  - [AqibJavedZeepalm/stackyard](https://github.com/AqibJavedZeepalm/stackyard) ⭐71 — Free, open-source app for Windows and macOS that finds every SDK and toolchain on your mac
-- **2026-10-26** · topik `creative coding` —
   - [pycodebr/heditor](https://github.com/pycodebr/heditor) ⭐97 — Creative vertical video editing skill for AI agents (Claude Code, Codex, OpenCode, Cursor,
   - [midasmatterhorn/artcraft-skills](https://github.com/midasmatterhorn/artcraft-skills) ⭐42 — Agent skills (SKILL.md) for the ArtCraft Rust creative suite — evidence-verified, MCP/CLI 
 - **2026-10-27** · topik `llm tooling` —
@@ -303,3 +297,9 @@ Scan harian otomatis — topik berotasi tiap hari.
   - [PycKamil/skyfall](https://github.com/PycKamil/skyfall) ⭐3050 — A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands 
   - [rustyardorg/rustyard](https://github.com/rustyardorg/rustyard) ⭐1732 — Free, open-source app store and package manager for Rust apps. Includes an MCP server for 
   - [xuliang2024/lowb](https://github.com/xuliang2024/lowb) ⭐1262 — AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、C
+- **2026-12-28** · topik `flutter` —
+  - [Mohan-solutions/audiothing-reels](https://github.com/Mohan-solutions/audiothing-reels) ⭐626 — Audiothing Reels; tape echo and lo-fi delay plugin for the Windows desktop; tape saturatio
+  - [santiagorastogi2008/audiothing-vinyl-strip](https://github.com/santiagorastogi2008/audiothing-vinyl-strip) ⭐621 — Audiothing Vinyl Strip gives producers the company's record and tape emulation plugin on W
+  - [Shelanki/audiothing-echoes](https://github.com/Shelanki/audiothing-echoes) ⭐616 — Audiothing Echoes; tape echo plugin for the Windows desktop; dual-head delays, wow and flu
+  - [yyexee/dsh-go](https://github.com/yyexee/dsh-go) ⭐552 — dsh-go: DeepSeek Harness in your pocket — run DSH right on your phone, or remotely control
+  - [nadezhdabutler/softube-tape](https://github.com/nadezhdabutler/softube-tape) ⭐440 — Emulates classic studio tape saturation, compression and wow and flutter on tracks and bus
