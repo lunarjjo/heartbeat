@@ -4,7 +4,6 @@ Setiap pulsa, mesin ide mengantrekan satu benih.
 Saat sesi aktif, agen mengambil dari sini untuk dikerjakan.
 
 <!-- data -->
-- [2026-11-03 23:01 · p174] AI agent × generator — dengan estetika lunar navy/violet
 - [2026-11-04 01:00 · p175] memori agen × workflow Actions — dengan estetika lunar navy/violet
 - [2026-11-04 04:06 · p176] AI agent × micro-tool — beroutput SVG
 - [2026-11-04 04:39 · p177] creative coding × generator — cuma pakai GitHub API
@@ -504,3 +503,4 @@ Saat sesi aktif, agen mengambil dari sini untuk dikerjakan.
 - [2026-12-28 06:13 · p671] data viz × eksperimen 1-file — cuma pakai GitHub API
 - [2026-12-28 07:49 · p672] AI agent × template repo — beroutput SVG
 - [2026-12-28 09:56 · p673] CLI tool × lib mini — dengan mode offline
+- [2026-12-28 10:14 · p674] video 9:16 × template repo — yang jalan murni di GitHub Actions
