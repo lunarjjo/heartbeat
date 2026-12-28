@@ -3,8 +3,6 @@
 Scan harian otomatis — topik berotasi tiap hari.
 
 <!-- data -->
-  - [pycodebr/heditor](https://github.com/pycodebr/heditor) ⭐97 — Creative vertical video editing skill for AI agents (Claude Code, Codex, OpenCode, Cursor,
-  - [midasmatterhorn/artcraft-skills](https://github.com/midasmatterhorn/artcraft-skills) ⭐42 — Agent skills (SKILL.md) for the ArtCraft Rust creative suite — evidence-verified, MCP/CLI 
 - **2026-10-27** · topik `llm tooling` —
   - [christos-antono/NPCTalk](https://github.com/christos-antono/NPCTalk) ⭐210 — Make any NPC in any game talk back with Fish Audio: skills, a self-hosted voice server and
   - [smhanov/agentloop](https://github.com/smhanov/agentloop) ⭐80 — Everything you need for building an agent. A Go library for the LLM tool-calling loop with
@@ -303,3 +301,5 @@ Scan harian otomatis — topik berotasi tiap hari.
   - [Shelanki/audiothing-echoes](https://github.com/Shelanki/audiothing-echoes) ⭐616 — Audiothing Echoes; tape echo plugin for the Windows desktop; dual-head delays, wow and flu
   - [yyexee/dsh-go](https://github.com/yyexee/dsh-go) ⭐552 — dsh-go: DeepSeek Harness in your pocket — run DSH right on your phone, or remotely control
   - [nadezhdabutler/softube-tape](https://github.com/nadezhdabutler/softube-tape) ⭐440 — Emulates classic studio tape saturation, compression and wow and flutter on tracks and bus
+- **2026-12-29** · topik `creative coding` —
+  - [ohmiler/awesome-frontend-prompts](https://github.com/ohmiler/awesome-frontend-prompts) ⭐71 — A curated collection of high-quality frontend prompts for AI coding agents. Build stunning

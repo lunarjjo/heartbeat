@@ -4,7 +4,6 @@ Setiap pulsa, mesin ide mengantrekan satu benih.
 Saat sesi aktif, agen mengambil dari sini untuk dikerjakan.
 
 <!-- data -->
-- [2026-11-04 06:38 · p178] otomasi GitHub × generator — beroutput SVG
 - [2026-11-04 08:28 · p179] creative coding × template repo — yang jalan murni di GitHub Actions
 - [2026-11-04 09:04 · p180] Flutter × template repo — dengan estetika lunar navy/violet
 - [2026-11-04 10:13 · p181] data viz × template repo — dengan estetika lunar navy/violet
@@ -504,3 +503,4 @@ Saat sesi aktif, agen mengambil dari sini untuk dikerjakan.
 - [2026-12-28 14:54 · p675] creative coding × lib mini — cuma pakai GitHub API
 - [2026-12-28 18:53 · p676] AI agent × generator — cuma pakai GitHub API
 - [2026-12-28 19:21 · p677] otomasi GitHub × template repo — tanpa dependency eksternal
+- [2026-12-29 01:48 · p678] otomasi GitHub × lib mini — dengan estetika lunar navy/violet
