@@ -3,12 +3,6 @@
 Scan harian otomatis — topik berotasi tiap hari.
 
 <!-- data -->
-- **2026-10-27** · topik `llm tooling` —
-  - [christos-antono/NPCTalk](https://github.com/christos-antono/NPCTalk) ⭐210 — Make any NPC in any game talk back with Fish Audio: skills, a self-hosted voice server and
-  - [smhanov/agentloop](https://github.com/smhanov/agentloop) ⭐80 — Everything you need for building an agent. A Go library for the LLM tool-calling loop with
-  - [anisayari/sparky](https://github.com/anisayari/sparky) ⭐61 — 🔒 Your private AI assistant, 100% local on Windows: chat, vision, documents (RAG), web sea
-  - [rakeshnitb23/toolism](https://github.com/rakeshnitb23/toolism) ⭐49 — Measure and safely cut the token cost of LLM tool and MCP schemas, with equivalence checki
-- **2026-10-28** · topik `remotion` —
   - [eness/php2shell-CVE-2026-109618-CVE-2026-109619-PoC](https://github.com/eness/php2shell-CVE-2026-109618-CVE-2026-109619-PoC) ⭐1028 — Proof-of-Concept (PoC) exploit for php2shell (CVE-2026-109618 / CVE-2026-109619), demonstr
   - [VallierDev/uu-remote-linux](https://github.com/VallierDev/uu-remote-linux) ⭐478 — 非官方 UU 远程 Linux 被控端 · Unofficial Linux host for NetEase UU Remote
   - [actionow-ai/vvv](https://github.com/actionow-ai/vvv) ⭐418 — Build a video template once, reuse it across coding agents. Editable Remotion templates an
@@ -303,3 +297,9 @@ Scan harian otomatis — topik berotasi tiap hari.
   - [nadezhdabutler/softube-tape](https://github.com/nadezhdabutler/softube-tape) ⭐440 — Emulates classic studio tape saturation, compression and wow and flutter on tracks and bus
 - **2026-12-29** · topik `creative coding` —
   - [ohmiler/awesome-frontend-prompts](https://github.com/ohmiler/awesome-frontend-prompts) ⭐71 — A curated collection of high-quality frontend prompts for AI coding agents. Build stunning
+- **2026-12-30** · topik `llm tooling` —
+  - [Cli-red/autogen](https://github.com/Cli-red/autogen) ⭐505 — Autogen is a code generation tool for multi-agent LLM workflows on Windows. Supports agent
+  - [malhotrawesley/smolagents](https://github.com/malhotrawesley/smolagents) ⭐500 — Smolagents is a lightweight Python library for building code-writing AI agents. Supports s
+  - [am0reno/lepton-ai](https://github.com/am0reno/lepton-ai) ⭐491 — Serves and scales open-source LLM models with built-in fine-tuning, tooling and cloud depl
+  - [Aero-by-AI/live-weights](https://github.com/Aero-by-AI/live-weights) ⭐256 — Edit the weights of a running local LLM (GGUF, llama.cpp or Gufo): live weight editor, deb
+  - [lamda-bbo/Agentic-EDA](https://github.com/lamda-bbo/Agentic-EDA) ⭐131 — Official code and artifacts for "LLM Agents Can Beat Commercial EDA Tool from Scratch"
