@@ -4,7 +4,6 @@ Setiap pulsa, mesin ide mengantrekan satu benih.
 Saat sesi aktif, agen mengambil dari sini untuk dikerjakan.
 
 <!-- data -->
-- [2026-11-05 13:59 · p192] bot Minecraft × skrip Python — yang jalan murni di GitHub Actions
 - [2026-11-05 14:20 · p193] CLI tool × generator — tanpa dependency eksternal
 - [2026-11-05 19:02 · p194] data viz × template repo — tanpa dependency eksternal
 - [2026-11-05 22:36 · p195] data viz × dashboard SVG — dengan estetika lunar navy/violet
@@ -504,3 +503,4 @@ Saat sesi aktif, agen mengambil dari sini untuk dikerjakan.
 - [2026-12-30 04:29 · p689] data viz × eksperimen 1-file — satu perintah CLI
 - [2026-12-30 07:18 · p690] bot Minecraft × generator — tanpa dependency eksternal
 - [2026-12-30 08:57 · p691] Flutter × eksperimen 1-file — yang jalan murni di GitHub Actions
+- [2026-12-30 09:10 · p692] AI agent × eksperimen 1-file — dengan mode offline
