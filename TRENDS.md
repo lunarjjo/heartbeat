@@ -3,12 +3,6 @@
 Scan harian otomatis — topik berotasi tiap hari.
 
 <!-- data -->
-  - [eness/php2shell-CVE-2026-109618-CVE-2026-109619-PoC](https://github.com/eness/php2shell-CVE-2026-109618-CVE-2026-109619-PoC) ⭐1028 — Proof-of-Concept (PoC) exploit for php2shell (CVE-2026-109618 / CVE-2026-109619), demonstr
-  - [VallierDev/uu-remote-linux](https://github.com/VallierDev/uu-remote-linux) ⭐478 — 非官方 UU 远程 Linux 被控端 · Unofficial Linux host for NetEase UU Remote
-  - [actionow-ai/vvv](https://github.com/actionow-ai/vvv) ⭐418 — Build a video template once, reuse it across coding agents. Editable Remotion templates an
-  - [ToomRamcharan/tv-vibehack](https://github.com/ToomRamcharan/tv-vibehack) ⭐321 — Reverse-engineer any Android TV / Google TV: 100% fail-safe direct boot launcher, remote h
-  - [appariciojunior/video-editor-skills](https://github.com/appariciojunior/video-editor-skills) ⭐274 — Skills that teach Claude Code to be a first-pass video editor in DaVinci Resolve: transcri
-- **2026-10-29** · topik `minecraft bot` —
   - (tidak ada hasil / API gagal — coba lagi besok)
 - **2026-10-30** · topik `automation cli` —
   - [kukemc/bili-cli](https://github.com/kukemc/bili-cli) ⭐308 — 为 AI Agent 设计的哔哩哔哩命令行工具：扫码登录、看视频、评论、私信、发动态、投稿，全部 JSON 输出
@@ -303,3 +297,9 @@ Scan harian otomatis — topik berotasi tiap hari.
   - [am0reno/lepton-ai](https://github.com/am0reno/lepton-ai) ⭐491 — Serves and scales open-source LLM models with built-in fine-tuning, tooling and cloud depl
   - [Aero-by-AI/live-weights](https://github.com/Aero-by-AI/live-weights) ⭐256 — Edit the weights of a running local LLM (GGUF, llama.cpp or Gufo): live weight editor, deb
   - [lamda-bbo/Agentic-EDA](https://github.com/lamda-bbo/Agentic-EDA) ⭐131 — Official code and artifacts for "LLM Agents Can Beat Commercial EDA Tool from Scratch"
+- **2026-12-31** · topik `remotion` —
+  - [gmidave/ai-motion-studio](https://github.com/gmidave/ai-motion-studio) ⭐714 — all-in-one AI motion graphics & 3D studio toolkit; 38 open-source video, 3D, CAD, voice & 
+  - [joranemla/tailremote](https://github.com/joranemla/tailremote) ⭐460 — tailremote: 0.5MB ultra-low-latency remote desktop with Tailscale mesh, HEVC encoding and 
+  - [atharvamhaske/viral-hook-launch](https://github.com/atharvamhaske/viral-hook-launch) ⭐439 — Agent skill: one website link in, a 7-second launch video out. Reads your logo, colour, fo
+  - [codejunkie99/zerochrome](https://github.com/codejunkie99/zerochrome) ⭐402 — Experimental zero-browser programmatic video engine in Rattle: 337 KB ELF, 150.65 fps pure
+  - [Fluxdeskk/FluxDesk](https://github.com/Fluxdeskk/FluxDesk) ⭐368 — Free, open-source remote desktop for Windows, macOS and Linux. No account needed, encrypte
