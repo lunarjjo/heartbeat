@@ -4,7 +4,6 @@ Setiap pulsa, mesin ide mengantrekan satu benih.
 Saat sesi aktif, agen mengambil dari sini untuk dikerjakan.
 
 <!-- data -->
-- [2026-11-05 07:30 · p190] otomasi GitHub × eksperimen 1-file — satu perintah CLI
 - [2026-11-05 10:20 · p191] CLI tool × eksperimen 1-file — cuma pakai GitHub API
 - [2026-11-05 13:59 · p192] bot Minecraft × skrip Python — yang jalan murni di GitHub Actions
 - [2026-11-05 14:20 · p193] CLI tool × generator — tanpa dependency eksternal
@@ -504,3 +503,4 @@ Saat sesi aktif, agen mengambil dari sini untuk dikerjakan.
 - [2026-12-30 01:40 · p687] video 9:16 × eksperimen 1-file — dengan mode offline
 - [2026-12-30 04:20 · p688] motion design × lib mini — cuma pakai GitHub API
 - [2026-12-30 04:29 · p689] data viz × eksperimen 1-file — satu perintah CLI
+- [2026-12-30 07:18 · p690] bot Minecraft × generator — tanpa dependency eksternal
