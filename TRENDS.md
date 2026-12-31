@@ -3,8 +3,6 @@
 Scan harian otomatis — topik berotasi tiap hari.
 
 <!-- data -->
-  - (tidak ada hasil / API gagal — coba lagi besok)
-- **2026-10-30** · topik `automation cli` —
   - [kukemc/bili-cli](https://github.com/kukemc/bili-cli) ⭐308 — 为 AI Agent 设计的哔哩哔哩命令行工具：扫码登录、看视频、评论、私信、发动态、投稿，全部 JSON 输出
   - [Juwan-Hwang/omni2api](https://github.com/Juwan-Hwang/omni2api) ⭐44 — Anything to API (万物皆可2API): put an AI agent, a script, or even yourself behind an OpenAI-c
 - **2026-10-31** · topik `github actions` —
@@ -303,3 +301,5 @@ Scan harian otomatis — topik berotasi tiap hari.
   - [atharvamhaske/viral-hook-launch](https://github.com/atharvamhaske/viral-hook-launch) ⭐439 — Agent skill: one website link in, a 7-second launch video out. Reads your logo, colour, fo
   - [codejunkie99/zerochrome](https://github.com/codejunkie99/zerochrome) ⭐402 — Experimental zero-browser programmatic video engine in Rattle: 337 KB ELF, 150.65 fps pure
   - [Fluxdeskk/FluxDesk](https://github.com/Fluxdeskk/FluxDesk) ⭐368 — Free, open-source remote desktop for Windows, macOS and Linux. No account needed, encrypte
+- **2027-01-01** · topik `minecraft bot` —
+  - (tidak ada hasil / API gagal — coba lagi besok)
