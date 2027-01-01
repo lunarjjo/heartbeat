@@ -3,12 +3,6 @@
 Scan harian otomatis — topik berotasi tiap hari.
 
 <!-- data -->
-  - [kukemc/bili-cli](https://github.com/kukemc/bili-cli) ⭐308 — 为 AI Agent 设计的哔哩哔哩命令行工具：扫码登录、看视频、评论、私信、发动态、投稿，全部 JSON 输出
-  - [Juwan-Hwang/omni2api](https://github.com/Juwan-Hwang/omni2api) ⭐44 — Anything to API (万物皆可2API): put an AI agent, a script, or even yourself behind an OpenAI-c
-- **2026-10-31** · topik `github actions` —
-  - [winnin/farol](https://github.com/winnin/farol) ⭐169 — Know the risk of merging a pull request, and where it lives. Free, open-source CLI and Git
-  - [sanjayadanushka712/TaskFlow](https://github.com/sanjayadanushka712/TaskFlow) ⭐125 — End-to-end DevOps TaskFlow API — FastAPI, PostgreSQL, SQLAlchemy, Alembic, Docker Compose,
-  - [codician-team/diffinery](https://github.com/codician-team/diffinery) ⭐72 — Open-source, agent-first GitHub and GitHub Actions alternative that runs on your own Cloud
   - [Spectrmachina/Ztrust](https://github.com/Spectrmachina/Ztrust) ⭐65 — Zero-trust supply-chain security for open source: detects malicious & vulnerable dependenc
 - **2026-11-01** · topik `ai agent` —
   - [wangzan101/Mika](https://github.com/wangzan101/Mika) ⭐2548 — Mika — 你手机上的私人 AI 助理，替你操作 App、上网、把事办成。An on-device AI agent for Android that operates apps
@@ -303,3 +297,9 @@ Scan harian otomatis — topik berotasi tiap hari.
   - [Fluxdeskk/FluxDesk](https://github.com/Fluxdeskk/FluxDesk) ⭐368 — Free, open-source remote desktop for Windows, macOS and Linux. No account needed, encrypte
 - **2027-01-01** · topik `minecraft bot` —
   - (tidak ada hasil / API gagal — coba lagi besok)
+- **2027-01-02** · topik `flutter` —
+  - [kyle-labs34/waves-j37-tape](https://github.com/kyle-labs34/waves-j37-tape) ⭐677 — For mixing and mastering engineers, Waves J37 Tape emulates the vintage Abbey Road tape ma
+  - [NavarroGiang/universal-audio-oxide-tape-recorder](https://github.com/NavarroGiang/universal-audio-oxide-tape-recorder) ⭐672 — Emulates reel-to-reel tape saturation, wow, flutter and harmonic coloration in the Windows
+  - [lewisstephanie1997/universal-audio-studer-a800](https://github.com/lewisstephanie1997/universal-audio-studer-a800) ⭐670 — Universal Audio Studer A800 is a tape machine emulation plugin for Windows DAWs. Includes 
+  - [feiniaonn/WallForge](https://github.com/feiniaonn/WallForge) ⭐300 — 轻幕 (WallForge) · 非官方 Android 端 Wallpaper Engine 创意工坊客户端与统一动态壁纸引擎 | Unofficial Android Wall
+  - [lhjyxy/GitApps](https://github.com/lhjyxy/GitApps) ⭐243 — GitApps — 面向全球用户的 Android 开源应用商店：多语言界面、全界面自动翻译、用母语搜外语应用、下载安装更新一条龙；在中国大陆也无需魔法直连 GitHub，体验同样
