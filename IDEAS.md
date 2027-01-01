@@ -4,7 +4,6 @@ Setiap pulsa, mesin ide mengantrekan satu benih.
 Saat sesi aktif, agen mengambil dari sini untuk dikerjakan.
 
 <!-- data -->
-- [2026-11-07 23:37 · p219] bot Minecraft × micro-tool — satu perintah CLI
 - [2026-11-07 23:54 · p220] creative coding × workflow Actions — dengan mode offline
 - [2026-11-08 03:03 · p221] creative coding × dashboard SVG — yang jalan murni di GitHub Actions
 - [2026-11-08 03:28 · p222] otomasi GitHub × workflow Actions — khusus untuk @kasyaira
@@ -504,3 +503,4 @@ Saat sesi aktif, agen mengambil dari sini untuk dikerjakan.
 - [2027-01-01 18:47 · p716] Flutter × generator — beroutput SVG
 - [2027-01-01 23:29 · p717] creative coding × eksperimen 1-file — beroutput SVG
 - [2027-01-02 03:03 · p718] motion design × workflow Actions — dengan mode offline
+- [2027-01-02 03:25 · p719] motion design × template repo — tanpa dependency eksternal
